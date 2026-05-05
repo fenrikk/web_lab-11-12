@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Форма запису | Лабораторна 11-12</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body data-page="form">
+    <main class="container">
+      <header class="page-header">
+        <h1 id="formTitle">Створення запису</h1>
+        <div class="actions-row">
+          <a class="btn btn-secondary" href="../index.html">На головну</a>
+          <a class="btn btn-secondary" href="./catalog.html">До каталогу</a>
+        </div>
+      </header>
+
+      <section class="panel">
+        <div id="formMessage" class="state hidden" role="status"></div>
+        <form id="itemForm" novalidate>
+          <input type="hidden" name="id" />
+
+          <label>
+            Назва *
+            <input type="text" name="title" maxlength="100" required />
+          </label>
+
+          <label>
+            Категорія *
+            <select name="category" required>
+              <option value="">Оберіть категорію</option>
+              <option value="frontend">Frontend</option>
+              <option value="backend">Backend</option>
+              <option value="design">Design</option>
+              <option value="marketing">Marketing</option>
+            </select>
+          </label>
+
+          <label>
+            Статус *
+            <select name="status" required>
+              <option value="">Оберіть статус</option>
+              <option value="draft">draft</option>
+              <option value="published">published</option>
+              <option value="archived">archived</option>
+            </select>
+          </label>
+
+          <label>
+            Ціна *
+            <input type="number" name="price" min="0" max="50000" step="1" required />
+          </label>
+
+          <label>
+            Опис *
+            <textarea name="description" rows="4" maxlength="500" required></textarea>
+          </label>
+
+          <div id="formErrors" class="form-errors hidden"></div>
+          <div class="actions-row">
+            <button id="submitBtn" class="btn" type="submit">Зберегти</button>
+            <button id="cancelBtn" class="btn btn-secondary" type="button">Скасувати</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+  </html>

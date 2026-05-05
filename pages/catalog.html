@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог | Лабораторна 11-12</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body data-page="catalog">
+    <main class="container">
+      <header class="page-header">
+        <h1>Каталог записів</h1>
+        <div class="actions-row">
+          <a class="btn btn-secondary" href="../index.html">На головну</a>
+          <a class="btn" href="./item-form.html">+ Новий запис</a>
+        </div>
+      </header>
+
+      <section class="panel">
+        <h2>Пошук і фільтри</h2>
+        <form id="filtersForm" class="filters-grid">
+          <label>
+            Пошук
+            <input type="search" name="query" placeholder="Пошук за текстом..." />
+          </label>
+          <label>
+            Категорія
+            <select name="category">
+              <option value="all">Усі</option>
+              <option value="frontend">Frontend</option>
+              <option value="backend">Backend</option>
+              <option value="design">Design</option>
+              <option value="marketing">Marketing</option>
+            </select>
+          </label>
+          <label>
+            Сортувати за
+            <select name="sortBy">
+              <option value="id">ID</option>
+              <option value="title">Назва</option>
+              <option value="price">Ціна</option>
+            </select>
+          </label>
+          <label>
+            Напрям сортування
+            <select name="order">
+              <option value="asc">За зростанням</option>
+              <option value="desc">За спаданням</option>
+            </select>
+          </label>
+          <label>
+            На сторінці
+            <select name="limit">
+              <option value="4">4</option>
+              <option value="6">6</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+          <div class="actions-row">
+            <button class="btn" type="submit">Застосувати</button>
+            <button id="resetFiltersBtn" class="btn btn-secondary" type="button">Скинути</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div id="globalMessage" class="state state-success hidden" role="status"></div>
+        <div id="listState" class="state hidden" role="status"></div>
+        <div id="itemsList" class="cards"></div>
+
+        <div class="pagination">
+          <button id="prevPageBtn" class="btn btn-secondary" type="button">Попередня</button>
+          <span id="pageInfo"></span>
+          <button id="nextPageBtn" class="btn btn-secondary" type="button">Наступна</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="../js/main.js"></script>
+  </body>
+  </html>

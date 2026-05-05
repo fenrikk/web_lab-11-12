@@ -1,0 +1,101 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "Landing Page для курсів",
+      "category": "frontend",
+      "status": "published",
+      "price": 1800,
+      "description": "Односторінковий сайт з адаптивною версткою та інтеграцією форми."
+    },
+    {
+      "id": "2",
+      "title": "Панель адміністратора LMS",
+      "category": "backend",
+      "status": "draft",
+      "price": 4200,
+      "description": "API-орієнтований модуль для керування курсами і ролями користувачів."
+    },
+    {
+      "id": "3",
+      "title": "Редизайн особистого кабінету",
+      "category": "design",
+      "status": "published",
+      "price": 2600,
+      "description": "Оновлення UX-флоу для швидкого доступу до прогресу навчання."
+    },
+    {
+      "id": "5",
+      "title": "Каталог онлайн-курсів",
+      "category": "frontend",
+      "status": "published",
+      "price": 2100,
+      "description": "Сторінка з фільтрами, сортуванням, пагінацією та адаптивними картками."
+    },
+    {
+      "id": "6",
+      "title": "Сервіс аналітики результатів",
+      "category": "backend",
+      "status": "draft",
+      "price": 4700,
+      "description": "Обробка статистики проходження тестів та формування звітів."
+    },
+    {
+      "id": "7",
+      "title": "UI Kit для освітнього порталу",
+      "category": "design",
+      "status": "published",
+      "price": 1500,
+      "description": "Набір компонентів інтерфейсу для швидкого складання сторінок."
+    },
+    {
+      "id": "9",
+      "title": "Модуль підписки на новини",
+      "category": "frontend",
+      "status": "archived",
+      "price": 900,
+      "description": "Форма збору email із валідацією та надсиланням через API."
+    },
+    {
+      "id": "10",
+      "title": "REST шлюз для мобільного застосунку",
+      "category": "backend",
+      "status": "published",
+      "price": 5100,
+      "description": "Сервіс уніфікації маршрутів для клієнтів вебу та мобільних платформ."
+    },
+    {
+      "title": "ококо",
+      "category": "frontend",
+      "status": "draft",
+      "price": 2000,
+      "description": "крутоойцуойцо9\n",
+      "id": "vgZKhVhu-IU"
+    },
+    {
+      "title": "кирки",
+      "category": "frontend",
+      "status": "draft",
+      "price": 2000,
+      "description": "йош9цуошуйцош-у0ц",
+      "id": "Ij4f8LgAKXQ"
+    },
+    {
+      "title": "hwqe8h8euy0w",
+      "category": "frontend",
+      "status": "draft",
+      "price": 2000,
+      "description": "kirirrrrrrrr",
+      "id": "m7t0Dp2s-ho"
+    },
+    {
+      "title": "jqi9e2wji-9ewq",
+      "category": "frontend",
+      "status": "draft",
+      "price": 2000,
+      "description": "erwk90qek8ewqk98qwe\n",
+      "id": "k-1KUEoeOlY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
